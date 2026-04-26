@@ -1,0 +1,8 @@
+pyttsx3
+SpeechRecognition
+keyboard
+pyjokes
+word2number
+pyaudio
+opencv-python
+deepface
